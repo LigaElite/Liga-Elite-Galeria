@@ -417,6 +417,23 @@ footer {
     return String(value ?? "").trim();
   }
 
+  // OBTENER EL ID DE UNA IMAGEN DE GOOGLE DRIVE
+
+  function getDriveFileId(url) {
+    if (!url) return "";
+    const value = String(url).trim();
+    const patterns = [
+      /drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/,
+      /[?&]id=([a-zA-Z0-9_-]+)/,
+      /drive\.google\.com\/open\?id=([a-zA-Z0-9_-]+)/
+    ];
+    for (const pattern of patterns) {
+      const match = value.match(pattern);
+      if (match) return match[1];
+    }
+    return "";
+  }
+
   // GENERAR TARJETAS
 
   function renderAlbums(rows) {
@@ -448,6 +465,11 @@ footer {
       "linkdedrive", "linkdrive", "drive", "enlace", "enlacededrive"
     );
 
+    // La portada es opcional: si la celda está vacía, se conserva el fondo original.
+    const coverIndex = findColumn(
+      "linkdeportada", "portada", "linkportada", "imagendeportada"
+    );
+
     const requiredMissing =
       titleIndex === -1 ||
       dateIndex === -1 ||
@@ -464,7 +486,8 @@ footer {
       title: safeText(row[titleIndex]),
       date: makeDateLabel(row[dateIndex]),
       count: safeText(row[countIndex]),
-      link: safeText(row[linkIndex])
+      link: safeText(row[linkIndex]),
+      cover: coverIndex !== -1 ? safeText(row[coverIndex]) : ""
     })).filter(album => album.title && album.link);
 
     if (!albums.length) {
@@ -479,6 +502,14 @@ footer {
 
       const card = document.createElement("a");
       card.className = "date-card";
+
+      // Convierte un enlace compartido de Google Drive en una URL visible como imagen.
+      const coverId = getDriveFileId(album.cover);
+      if (coverId) {
+        card.classList.add("has-cover");
+        card.style.backgroundImage = `url("https://drive.google.com/thumbnail?id=${encodeURIComponent(coverId)}&sz=w1600")`;
+      }
+
       card.href = album.link;
       card.target = "_blank";
       card.rel = "noopener noreferrer";
