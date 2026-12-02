@@ -1,18 +1,16 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Liga Élite | Galería Oficial</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:ital,wght@0,800;0,900;1,900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
-
 * {
   margin: 0;
   padding: 0;
@@ -57,8 +55,6 @@ header::after {
   gap: 25px;
 }
 
-/* LOGO PNG TRANSPARENTE */
-
 .logo {
   width: 100px;
   height: 100px;
@@ -68,8 +64,6 @@ header::after {
   filter: drop-shadow(0 0 12px rgba(40, 160, 255, 0.35));
 }
 
-/* NOMBRE DE LA LIGA */
-
 .brand h1 {
   font-family: 'Montserrat', sans-serif;
   font-weight: 900;
@@ -77,7 +71,6 @@ header::after {
   font-size: clamp(32px, 5vw, 57px);
   letter-spacing: 1px;
   line-height: 1.1;
-
   background: linear-gradient(
     180deg,
     #ffffff 0%,
@@ -87,15 +80,13 @@ header::after {
     #ffffff 85%,
     #829ab8 100%
   );
-
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-
   filter: drop-shadow(0 2px 6px rgba(80, 170, 255, 0.4));
 }
 
-/* CONTENIDO PRINCIPAL */
+/* CONTENIDO */
 
 main {
   max-width: 1400px;
@@ -103,15 +94,12 @@ main {
   padding: 65px 6%;
 }
 
-/* TÍTULO GALERÍA */
-
 .section-title {
   font-family: 'Anton', sans-serif;
   font-size: clamp(34px, 5vw, 48px);
   letter-spacing: 1px;
   line-height: 1.1;
   margin-bottom: 12px;
-
   background: linear-gradient(
     180deg,
     #ffffff 0%,
@@ -121,11 +109,9 @@ main {
     #f4faff 82%,
     #829ab8 100%
   );
-
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
-
   filter: drop-shadow(0 3px 10px rgba(70, 160, 255, 0.3));
 }
 
@@ -137,7 +123,7 @@ main {
   margin-bottom: 40px;
 }
 
-/* TARJETAS DE FECHAS */
+/* TARJETAS */
 
 .gallery-grid {
   display: grid;
@@ -152,7 +138,6 @@ main {
   flex-direction: column;
   justify-content: flex-end;
   padding: 38px;
-
   overflow: hidden;
   border-radius: 22px;
   text-decoration: none;
@@ -165,6 +150,9 @@ main {
       transparent 40%
     ),
     linear-gradient(145deg, #1760ad, #102d59 55%, #07152d);
+
+  background-size: cover;
+  background-position: center;
 
   border: 1px solid rgba(175, 220, 255, 0.65);
 
@@ -181,10 +169,10 @@ main {
   position: absolute;
   inset: 0;
   background: linear-gradient(
-    125deg,
-    transparent 25%,
-    rgba(180, 225, 255, 0.12) 50%,
-    transparent 70%
+    180deg,
+    rgba(3, 10, 25, 0.05) 15%,
+    rgba(3, 10, 25, 0.25) 45%,
+    rgba(3, 10, 25, 0.90) 100%
   );
   pointer-events: none;
 }
@@ -192,30 +180,29 @@ main {
 .date-card:hover {
   transform: translateY(-8px);
   border-color: #e5f5ff;
-
   box-shadow:
     0 0 25px rgba(55, 160, 255, 0.45),
     0 20px 45px rgba(0, 0, 0, 0.45);
 }
 
-/* CANTIDAD DE FOTOS */
+.date-card > * {
+  position: relative;
+  z-index: 1;
+}
 
 .photo-count {
   position: absolute;
   top: 28px;
   right: 28px;
-
   border: 1px solid #d9efff;
   border-radius: 30px;
   padding: 11px 22px;
-
   color: #ffffff;
   font-family: 'Montserrat', sans-serif;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 1px;
-
-  background: rgba(5, 20, 45, 0.5);
+  background: rgba(5, 20, 45, 0.65);
   box-shadow: 0 0 15px rgba(100, 190, 255, 0.25);
 }
 
@@ -224,7 +211,6 @@ main {
   font-size: 48px;
   letter-spacing: 1px;
   margin-bottom: 8px;
-
   color: #f1f8ff;
   text-shadow: 0 2px 12px rgba(150, 210, 255, 0.35);
 }
@@ -234,8 +220,6 @@ main {
   color: #d8e9fa;
 }
 
-/* ESTADOS DE CARGA Y MENSAJES */
-
 .gallery-message {
   grid-column: 1 / -1;
   color: #d5e5f7;
@@ -244,7 +228,7 @@ main {
   padding: 35px 15px;
 }
 
-/* PIE DE PÁGINA */
+/* PIE */
 
 footer {
   text-align: center;
@@ -255,10 +239,9 @@ footer {
   letter-spacing: 3px;
 }
 
-/* ADAPTACIÓN A CELULARES */
+/* CELULARES */
 
 @media (max-width: 700px) {
-
   header {
     padding: 20px 5%;
   }
@@ -309,7 +292,6 @@ footer {
     right: 22px;
   }
 }
-
 </style>
 </head>
 
@@ -317,7 +299,6 @@ footer {
 
 <header>
   <div class="header-content">
-
     <img
       class="logo"
       src="Emblema%20de%20f%C3%BAtbol%20Liga%20Elite%20con%20corona.png"
@@ -327,20 +308,16 @@ footer {
     <div class="brand">
       <h1>LIGA ÉLITE</h1>
     </div>
-
   </div>
 </header>
 
 <main>
-
   <h2 class="section-title">GALERÍA DE FOTOS</h2>
-
   <p class="section-description">LAS FOTOS DE CADA JORNADA</p>
 
   <section class="gallery-grid" id="gallery-grid" aria-live="polite">
     <p class="gallery-message">Cargando álbumes...</p>
   </section>
-
 </main>
 
 <footer>
@@ -349,217 +326,223 @@ footer {
 
 <script>
 
-  // CONEXIÓN CON GOOGLE SHEETS
+// CONEXIÓN CON GOOGLE SHEETS
 
-  const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTttAUPS0FpZuRmyN2S9Taolsx-Rz0f2XwqR0S9oF_kLW0JzeN4x3iUnxC4AtVpFAGbB_0a_oB6uCDS/pub?output=csv";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vTttAUPS0FpZuRmyN2S9Taolsx-Rz0f2XwqR0S9oF_kLW0JzeN4x3iUnxC4AtVpFAGbB_0a_oB6uCDS/pub?output=csv";
 
-  const gallery = document.getElementById("gallery-grid");
+const gallery = document.getElementById("gallery-grid");
 
-  // LECTOR CSV
+// LECTOR CSV
 
-  function parseCSV(text) {
-    const rows = [];
-    let row = [];
-    let cell = "";
-    let inQuotes = false;
+function parseCSV(text) {
+  const rows = [];
+  let row = [];
+  let cell = "";
+  let inQuotes = false;
 
-    for (let i = 0; i < text.length; i++) {
-      const char = text[i];
-      const next = text[i + 1];
+  for (let i = 0; i < text.length; i++) {
+    const char = text[i];
+    const next = text[i + 1];
 
-      if (char === '"' && inQuotes && next === '"') {
-        cell += '"';
-        i++;
-      } else if (char === '"') {
-        inQuotes = !inQuotes;
-      } else if (char === "," && !inQuotes) {
-        row.push(cell.trim());
-        cell = "";
-      } else if ((char === "\n" || char === "\r") && !inQuotes) {
-        if (char === "\r" && next === "\n") i++;
-        row.push(cell.trim());
+    if (char === '"' && inQuotes && next === '"') {
+      cell += '"';
+      i++;
+    } else if (char === '"') {
+      inQuotes = !inQuotes;
+    } else if (char === "," && !inQuotes) {
+      row.push(cell.trim());
+      cell = "";
+    } else if ((char === "\n" || char === "\r") && !inQuotes) {
+      if (char === "\r" && next === "\n") i++;
+      row.push(cell.trim());
 
-        if (row.some(value => value !== "")) {
-          rows.push(row);
-        }
-
-        row = [];
-        cell = "";
-      } else {
-        cell += char;
-      }
-    }
-
-    row.push(cell.trim());
-
-    if (row.some(value => value !== "")) {
-      rows.push(row);
-    }
-
-    return rows;
-  }
-
-  // NORMALIZAR ENCABEZADOS
-
-  function normalizeHeader(value) {
-    return (value || "")
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .toLowerCase()
-      .replace(/[^a-z0-9]/g, "");
-  }
-
-  function makeDateLabel(value) {
-    return (value || "").trim();
-  }
-
-  function safeText(value) {
-    return String(value ?? "").trim();
-  }
-
-  // OBTENER EL ID DE UNA IMAGEN DE GOOGLE DRIVE
-
-  function getDriveFileId(url) {
-    if (!url) return "";
-    const value = String(url).trim();
-    const patterns = [
-      /drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/,
-      /[?&]id=([a-zA-Z0-9_-]+)/,
-      /drive\.google\.com\/open\?id=([a-zA-Z0-9_-]+)/
-    ];
-    for (const pattern of patterns) {
-      const match = value.match(pattern);
-      if (match) return match[1];
-    }
-    return "";
-  }
-
-  // GENERAR TARJETAS
-
-  function renderAlbums(rows) {
-
-    if (!rows.length) {
-      gallery.innerHTML =
-        '<p class="gallery-message">Todavía no hay álbumes publicados.</p>';
-      return;
-    }
-
-    const headers = rows[0].map(normalizeHeader);
-
-    const findColumn = (...names) =>
-      headers.findIndex(header => names.includes(header));
-
-    const titleIndex = findColumn(
-      "titulo", "album", "nombre", "nombrealbum"
-    );
-
-    const dateIndex = findColumn(
-      "fecha", "fechadelalbum"
-    );
-
-    const countIndex = findColumn(
-      "cantidaddefotos", "fotos", "cantidadfotos"
-    );
-
-    const linkIndex = findColumn(
-      "linkdedrive", "linkdrive", "drive", "enlace", "enlacededrive"
-    );
-
-    // La portada es opcional: si la celda está vacía, se conserva el fondo original.
-    const coverIndex = findColumn(
-      "linkdeportada", "portada", "linkportada", "imagendeportada"
-    );
-
-    const requiredMissing =
-      titleIndex === -1 ||
-      dateIndex === -1 ||
-      countIndex === -1 ||
-      linkIndex === -1;
-
-    if (requiredMissing) {
-      gallery.innerHTML =
-        '<p class="gallery-message">Revisá los encabezados de la planilla: TITULO, FECHA, CANTIDAD DE FOTOS y LINK DE DRIVE.</p>';
-      return;
-    }
-
-    const albums = rows.slice(1).map(row => ({
-      title: safeText(row[titleIndex]),
-      date: makeDateLabel(row[dateIndex]),
-      count: safeText(row[countIndex]),
-      link: safeText(row[linkIndex]),
-      cover: coverIndex !== -1 ? safeText(row[coverIndex]) : ""
-    })).filter(album => album.title && album.link);
-
-    if (!albums.length) {
-      gallery.innerHTML =
-        '<p class="gallery-message">Todavía no hay álbumes cargados. Agregá una fila en la planilla para publicarlo.</p>';
-      return;
-    }
-
-    gallery.innerHTML = "";
-
-    albums.forEach(album => {
-
-      const card = document.createElement("a");
-      card.className = "date-card";
-
-      // Convierte un enlace compartido de Google Drive en una URL visible como imagen.
-      const coverId = getDriveFileId(album.cover);
-      if (coverId) {
-        card.classList.add("has-cover");
-        card.style.backgroundImage = `url("https://drive.google.com/thumbnail?id=${encodeURIComponent(coverId)}&sz=w1600")`;
+      if (row.some(value => value !== "")) {
+        rows.push(row);
       }
 
-      card.href = album.link;
-      card.target = "_blank";
-      card.rel = "noopener noreferrer";
+      row = [];
+      cell = "";
+    } else {
+      cell += char;
+    }
+  }
 
-      const count = document.createElement("span");
-      count.className = "photo-count";
-      count.textContent = album.count
-        ? `${album.count} FOTOS`
-        : "VER FOTOS";
+  row.push(cell.trim());
 
-      const title = document.createElement("h3");
-      title.textContent = album.title;
+  if (row.some(value => value !== "")) {
+    rows.push(row);
+  }
 
-      const date = document.createElement("p");
-      date.textContent = album.date;
+  return rows;
+}
 
-      card.append(count, title, date);
-      gallery.appendChild(card);
+// NORMALIZAR ENCABEZADOS
+
+function normalizeHeader(value) {
+  return (value || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+}
+
+function makeDateLabel(value) {
+  return (value || "").trim();
+}
+
+function safeText(value) {
+  return String(value ?? "").trim();
+}
+
+// OBTENER ID DE IMAGEN DE GOOGLE DRIVE
+
+function getDriveFileId(url) {
+  if (!url) return "";
+
+  const value = String(url).trim();
+
+  const patterns = [
+    /drive\.google\.com\/file\/d\/([a-zA-Z0-9_-]+)/,
+    /[?&]id=([a-zA-Z0-9_-]+)/,
+    /drive\.google\.com\/open\?id=([a-zA-Z0-9_-]+)/
+  ];
+
+  for (const pattern of patterns) {
+    const match = value.match(pattern);
+    if (match) return match[1];
+  }
+
+  return "";
+}
+
+// GENERAR TARJETAS
+
+function renderAlbums(rows) {
+
+  if (!rows.length) {
+    gallery.innerHTML =
+      '<p class="gallery-message">Todavía no hay álbumes publicados.</p>';
+    return;
+  }
+
+  const headers = rows[0].map(normalizeHeader);
+
+  const findColumn = (...names) =>
+    headers.findIndex(header => names.includes(header));
+
+  const titleIndex = findColumn(
+    "titulo", "album", "nombre", "nombrealbum"
+  );
+
+  const dateIndex = findColumn(
+    "fecha", "fechadelalbum"
+  );
+
+  const countIndex = findColumn(
+    "cantidaddefotos", "fotos", "cantidadfotos"
+  );
+
+  const linkIndex = findColumn(
+    "linkdedrive", "linkdrive", "drive", "enlace", "enlacededrive"
+  );
+
+  // NUEVA COLUMNA DE PORTADAS
+
+  const coverIndex = findColumn(
+    "linkdeportada",
+    "portada",
+    "linkportada",
+    "imagendeportada"
+  );
+
+  const requiredMissing =
+    titleIndex === -1 ||
+    dateIndex === -1 ||
+    countIndex === -1 ||
+    linkIndex === -1;
+
+  if (requiredMissing) {
+    gallery.innerHTML =
+      '<p class="gallery-message">Revisá los encabezados de la planilla: TITULO, FECHA, CANTIDAD DE FOTOS y LINK DE DRIVE.</p>';
+    return;
+  }
+
+  const albums = rows.slice(1).map(row => ({
+    title: safeText(row[titleIndex]),
+    date: makeDateLabel(row[dateIndex]),
+    count: safeText(row[countIndex]),
+    link: safeText(row[linkIndex]),
+    cover: coverIndex !== -1 ? safeText(row[coverIndex]) : ""
+  })).filter(album => album.title && album.link);
+
+  if (!albums.length) {
+    gallery.innerHTML =
+      '<p class="gallery-message">Todavía no hay álbumes cargados. Agregá una fila en la planilla para publicarlo.</p>';
+    return;
+  }
+
+  gallery.innerHTML = "";
+
+  albums.forEach(album => {
+
+    const card = document.createElement("a");
+    card.className = "date-card";
+
+    // IMAGEN DE PORTADA DE GOOGLE DRIVE
+
+    const coverId = getDriveFileId(album.cover);
+
+    if (coverId) {
+      card.style.backgroundImage =
+        `url("https://drive.google.com/thumbnail?id=${encodeURIComponent(coverId)}&sz=w1600")`;
+    }
+
+    card.href = album.link;
+    card.target = "_blank";
+    card.rel = "noopener noreferrer";
+
+    const count = document.createElement("span");
+    count.className = "photo-count";
+    count.textContent = album.count
+      ? `${album.count} FOTOS`
+      : "VER FOTOS";
+
+    const title = document.createElement("h3");
+    title.textContent = album.title;
+
+    const date = document.createElement("p");
+    date.textContent = album.date;
+
+    card.append(count, title, date);
+    gallery.appendChild(card);
+  });
+}
+
+// CARGAR ÁLBUMES
+
+async function loadAlbums() {
+  try {
+    const response = await fetch(SHEET_CSV_URL, {
+      cache: "no-store"
     });
-  }
 
-  // CARGAR ÁLBUMES
-
-  async function loadAlbums() {
-
-    try {
-
-      const response = await fetch(SHEET_CSV_URL, {
-        cache: "no-store"
-      });
-
-      if (!response.ok) {
-        throw new Error("No se pudo leer la planilla.");
-      }
-
-      const csvText = await response.text();
-
-      renderAlbums(parseCSV(csvText));
-
-    } catch (error) {
-
-      console.error(error);
-
-      gallery.innerHTML =
-        '<p class="gallery-message">No pudimos cargar los álbumes. Verificá que la planilla esté publicada en la web.</p>';
-
+    if (!response.ok) {
+      throw new Error("No se pudo leer la planilla.");
     }
-  }
 
-  loadAlbums();
+    const csvText = await response.text();
+
+    renderAlbums(parseCSV(csvText));
+
+  } catch (error) {
+    console.error(error);
+
+    gallery.innerHTML =
+      '<p class="gallery-message">No pudimos cargar los álbumes. Verificá que la planilla esté publicada en la web.</p>';
+  }
+}
+
+loadAlbums();
 
 </script>
 
